@@ -1,0 +1,258 @@
+{"level":"error","message":"MongoDB connection failed: querySrv ENOTFOUND _mongodb._tcp.cluster0.kmaqakb.mongodb.net","timestamp":"2026-02-28 00:07:07"}
+{"level":"error","message":"MongoDB connection failed: querySrv ENOTFOUND _mongodb._tcp.cluster0.kmaqakb.mongodb.net","timestamp":"2026-02-28 00:07:31"}
+{"level":"error","message":"MongoDB connection failed: querySrv ENOTFOUND _mongodb._tcp.cluster0.kmaqakb.mongodb.net","timestamp":"2026-02-28 00:09:10"}
+{"level":"error","message":"MongoDB connection failed: querySrv ENOTFOUND _mongodb._tcp.cluster0.kmaqakb.mongodb.net","timestamp":"2026-02-28 00:10:32"}
+{"level":"error","message":"MongoDB connection failed: querySrv ENOTFOUND _mongodb._tcp.cluster0.kmaqakb.mongodb.net","timestamp":"2026-02-28 00:10:49"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-02-28 08:42:32"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-02-28 08:42:32"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-02-28 08:42:32"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-02-28 08:42:32"}
+{"level":"error","message":"404 - Route /favicon.ico not found. - /favicon.ico","timestamp":"2026-02-28 08:42:42"}
+{"level":"error","message":"404 - Route /api not found. - /api","timestamp":"2026-02-28 08:42:47"}
+{"level":"error","message":"404 - Route /api not found. - /api","timestamp":"2026-02-28 08:58:14"}
+{"level":"error","message":"404 - Route /api not found. - /api","timestamp":"2026-02-28 08:58:15"}
+{"level":"error","message":"404 - Route /api not found. - /api","timestamp":"2026-02-28 08:58:28"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-02-28 09:31:13"}
+{"level":"warn","message":"MongoDB disconnected. Attempting to reconnect...","timestamp":"2026-02-28 09:31:15"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-02-28 09:31:16"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-02-28 09:31:16"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-02-28 09:31:16"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-02-28 09:31:16"}
+{"level":"error","message":"404 - Route /api not found. - /api","timestamp":"2026-02-28 09:31:20"}
+{"level":"error","message":"400 - phone is not allowed to be empty - /api/auth/register","timestamp":"2026-02-28 09:33:03"}
+{"level":"error","message":"400 - This restaurant does not support instant booking. - /api/reservations","timestamp":"2026-02-28 09:33:23"}
+{"level":"error","message":"Email send failed: Missing credentials for \"PLAIN\"","timestamp":"2026-02-28 09:33:37"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations","timestamp":"2026-02-28 09:33:37"}
+{"level":"error","message":"400 - scheduledAt must be greater than or equal to now - /api/reservations","timestamp":"2026-02-28 09:33:56"}
+{"level":"error","message":"400 - scheduledAt must be greater than or equal to now - /api/reservations","timestamp":"2026-02-28 09:33:57"}
+{"level":"error","message":"Email send failed: Missing credentials for \"PLAIN\"","timestamp":"2026-02-28 09:34:22"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations","timestamp":"2026-02-28 09:34:22"}
+{"level":"error","message":"Email send failed: Missing credentials for \"PLAIN\"","timestamp":"2026-02-28 09:39:53"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations","timestamp":"2026-02-28 09:39:53"}
+{"level":"warn","message":"MongoDB disconnected. Attempting to reconnect...","timestamp":"2026-02-28 10:25:59"}
+{"level":"warn","message":"MongoDB disconnected. Attempting to reconnect...","timestamp":"2026-02-28 11:49:21"}
+{"level":"warn","message":"MongoDB disconnected. Attempting to reconnect...","timestamp":"2026-02-28 11:56:55"}
+{"level":"warn","message":"MongoDB disconnected. Attempting to reconnect...","timestamp":"2026-02-28 12:46:55"}
+{"level":"error","message":"MongoDB connection failed: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/","timestamp":"2026-02-28 22:02:59"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-02-28 22:06:31"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-02-28 22:06:31"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-02-28 22:06:31"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-02-28 22:06:31"}
+{"level":"error","message":"404 - Route /api not found. - /api","timestamp":"2026-02-28 22:06:41"}
+{"level":"error","message":"404 - Route /favicon.ico not found. - /favicon.ico","timestamp":"2026-02-28 22:06:42"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-02-28 22:36:49"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-02-28 22:36:49"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-02-28 22:36:49"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-02-28 22:36:49"}
+{"level":"error","message":"404 - Route /api not found. - /api","timestamp":"2026-02-28 22:36:53"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-02-28 22:42:11"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-02-28 22:42:11"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-02-28 22:42:11"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-02-28 22:42:11"}
+{"level":"error","message":"404 - Route /api not found. - /api","timestamp":"2026-02-28 22:42:19"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations/my","timestamp":"2026-02-28 22:48:12"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations/my","timestamp":"2026-02-28 22:48:12"}
+{"level":"error","message":"400 - This restaurant does not support instant booking. - /api/reservations","timestamp":"2026-02-28 22:48:39"}
+{"level":"error","message":"400 - scheduledAt must be greater than or equal to now - /api/reservations","timestamp":"2026-02-28 22:48:59"}
+{"level":"error","message":"Email send failed: Missing credentials for \"PLAIN\"","timestamp":"2026-02-28 22:49:20"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations","timestamp":"2026-02-28 22:49:20"}
+{"level":"error","message":"Email send failed: Missing credentials for \"PLAIN\"","timestamp":"2026-02-28 22:53:25"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations","timestamp":"2026-02-28 22:53:25"}
+{"level":"error","message":"404 - Route /api not found. - /api","timestamp":"2026-02-28 23:04:12"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations/my","timestamp":"2026-02-28 23:04:31"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations/my","timestamp":"2026-02-28 23:04:32"}
+{"level":"error","message":"400 - This restaurant does not support instant booking. - /api/reservations","timestamp":"2026-02-28 23:04:39"}
+{"level":"error","message":"Email send failed: Missing credentials for \"PLAIN\"","timestamp":"2026-02-28 23:04:59"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations","timestamp":"2026-02-28 23:04:59"}
+{"level":"error","message":"Email send failed: Missing credentials for \"PLAIN\"","timestamp":"2026-02-28 23:05:29"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations","timestamp":"2026-02-28 23:05:29"}
+{"level":"error","message":"Email send failed: Missing credentials for \"PLAIN\"","timestamp":"2026-02-28 23:05:44"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations","timestamp":"2026-02-28 23:05:44"}
+{"level":"error","message":"Email send failed: Missing credentials for \"PLAIN\"","timestamp":"2026-02-28 23:09:53"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations","timestamp":"2026-02-28 23:09:53"}
+{"level":"error","message":"Email send failed: Missing credentials for \"PLAIN\"","timestamp":"2026-02-28 23:10:10"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations","timestamp":"2026-02-28 23:10:10"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations/my","timestamp":"2026-02-28 23:10:26"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations/my","timestamp":"2026-02-28 23:10:26"}
+{"level":"error","message":"MongoDB connection failed: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/","timestamp":"2026-03-01 10:24:37"}
+{"level":"error","message":"MongoDB connection failed: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/","timestamp":"2026-03-01 10:34:22"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-03-01 10:36:28"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 10:36:28"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 10:36:28"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 10:36:28"}
+{"level":"error","message":"Email send failed: Missing credentials for \"PLAIN\"","timestamp":"2026-03-01 10:37:26"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations","timestamp":"2026-03-01 10:37:26"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-03-01 10:52:13"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 10:52:13"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 10:52:13"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 10:52:13"}
+{"level":"error","message":"Email send failed: Missing credentials for \"PLAIN\"","timestamp":"2026-03-01 11:03:36"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations","timestamp":"2026-03-01 11:03:36"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-03-01 11:05:32"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 11:05:32"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 11:05:32"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 11:05:32"}
+{"level":"error","message":"404 - Route /api not found. - /api","timestamp":"2026-03-01 11:05:41"}
+{"level":"error","message":"404 - Route /favicon.ico not found. - /favicon.ico","timestamp":"2026-03-01 11:05:42"}
+{"level":"error","message":"Email send failed: Missing credentials for \"PLAIN\"","timestamp":"2026-03-01 11:06:15"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations","timestamp":"2026-03-01 11:06:15"}
+{"level":"error","message":"404 - Route /favicon.ico not found. - /favicon.ico","timestamp":"2026-03-01 11:15:31"}
+{"level":"error","message":"Email send failed: Missing credentials for \"PLAIN\"","timestamp":"2026-03-01 11:16:04"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations","timestamp":"2026-03-01 11:16:04"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-03-01 11:24:45"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 11:24:45"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 11:24:45"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 11:24:45"}
+{"level":"error","message":"Email send failed: Missing credentials for \"PLAIN\"","timestamp":"2026-03-01 11:25:19"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations","timestamp":"2026-03-01 11:25:19"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-03-01 11:26:33"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 11:26:33"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 11:26:33"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 11:26:33"}
+{"level":"error","message":"Email send failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-359037af180sm12073229a91.14 - gsmtp","timestamp":"2026-03-01 11:27:18"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations","timestamp":"2026-03-01 11:27:18"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-03-01 11:43:22"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 11:43:22"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 11:43:22"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 11:43:22"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-03-01 11:43:56"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 11:43:56"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 11:43:56"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 11:43:56"}
+{"level":"error","message":"500 - Reservation validation failed: preOrderItems.0.price: Path `price` is required., preOrderItems.0.name: Path `name` is required. - /api/reservations","timestamp":"2026-03-01 11:44:41"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-01.m9dd1md.mongodb.net","timestamp":"2026-03-01 11:52:45"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 11:52:45"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 11:52:45"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 11:52:45"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-03-01 11:52:54"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 11:52:54"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 11:52:54"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 11:52:54"}
+{"level":"error","message":"400 - This restaurant does not support instant booking. - /api/reservations","timestamp":"2026-03-01 11:55:04"}
+{"level":"error","message":"Email send failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-35912f87d0csm8904715a91.1 - gsmtp","timestamp":"2026-03-01 11:55:19"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations","timestamp":"2026-03-01 11:55:19"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-03-01 11:59:06"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 11:59:06"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 11:59:06"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 11:59:06"}
+{"level":"error","message":"Email send failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2adfab58c4asm112124595ad.0 - gsmtp","timestamp":"2026-03-01 12:00:03"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations","timestamp":"2026-03-01 12:00:03"}
+{"level":"warn","message":"MongoDB disconnected. Attempting to reconnect...","timestamp":"2026-03-01 12:18:43"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-03-01 13:44:23"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 13:44:23"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 13:44:23"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 13:44:23"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-03-01 13:50:16"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 13:50:16"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 13:50:16"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 13:50:16"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-03-01 13:52:00"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 13:52:00"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 13:52:00"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 13:52:00"}
+{"level":"error","message":"400 - This restaurant does not support instant booking. - /api/reservations","timestamp":"2026-03-01 13:53:56"}
+{"level":"info","message":"Email sent: <12f69f1f-121c-0a94-837d-624c7391bccd@tablemint.com>","timestamp":"2026-03-01 13:54:09"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations","timestamp":"2026-03-01 13:54:09"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations/my","timestamp":"2026-03-01 14:00:29"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations/my","timestamp":"2026-03-01 14:00:29"}
+{"level":"info","message":"Email sent: <e9bd744b-ac83-d7e3-3ad1-73e9448c8c27@tablemint.com>","timestamp":"2026-03-01 14:01:16"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations","timestamp":"2026-03-01 14:01:16"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-03-01 14:11:27"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 14:11:27"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 14:11:27"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 14:11:27"}
+{"level":"error","message":"400 - role must be [customer] - /api/auth/register","timestamp":"2026-03-01 14:14:44"}
+{"level":"error","message":"400 - role must be [customer] - /api/auth/register","timestamp":"2026-03-01 14:15:02"}
+{"level":"error","message":"400 - phone with value demo@restaurant.com fails to match the required pattern: /^[+]?[\\d\\s\\-]{7,15}$/. role must be [customer] - /api/auth/register","timestamp":"2026-03-01 14:16:53"}
+{"level":"error","message":"400 - phone with value 26783 fails to match the required pattern: /^[+]?[\\d\\s\\-]{7,15}$/. role must be [customer] - /api/auth/register","timestamp":"2026-03-01 14:17:10"}
+{"level":"error","message":"400 - role must be [customer] - /api/auth/register","timestamp":"2026-03-01 14:17:14"}
+{"level":"warn","message":"MongoDB disconnected. Attempting to reconnect...","timestamp":"2026-03-01 14:54:37"}
+{"level":"warn","message":"MongoDB disconnected. Attempting to reconnect...","timestamp":"2026-03-01 16:00:28"}
+{"level":"warn","message":"MongoDB disconnected. Attempting to reconnect...","timestamp":"2026-03-01 16:22:05"}
+{"level":"warn","message":"MongoDB disconnected. Attempting to reconnect...","timestamp":"2026-03-01 16:40:49"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-03-01 16:52:13"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 16:52:13"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 16:52:13"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 16:52:13"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-03-01 16:53:27"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 16:53:27"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 16:53:27"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 16:53:27"}
+{"level":"error","message":"400 - phone is not allowed to be empty - /api/auth/register","timestamp":"2026-03-01 16:55:05"}
+{"level":"error","message":"403 - Access denied. This resource requires one of these roles: customer. - /api/reservations","timestamp":"2026-03-01 16:57:36"}
+{"level":"error","message":"403 - Access denied. This resource requires one of these roles: admin, captain. - /api/reservations/restaurant/69a423d55b647a787b71cdc7?page=1&limit=15","timestamp":"2026-03-01 17:02:52"}
+{"level":"error","message":"403 - Access denied. This resource requires one of these roles: admin, captain. - /api/reservations/restaurant/69a423d55b647a787b71cdc7?page=1&limit=15","timestamp":"2026-03-01 17:02:52"}
+{"level":"error","message":"403 - Access denied. This resource requires one of these roles: admin, captain. - /api/reservations/restaurant/69a423d55b647a787b71cdc7?page=1&limit=15","timestamp":"2026-03-01 17:03:47"}
+{"level":"error","message":"403 - Access denied. This resource requires one of these roles: admin, captain. - /api/reservations/restaurant/69a423d55b647a787b71cdc7?page=1&limit=15","timestamp":"2026-03-01 17:03:47"}
+{"level":"error","message":"403 - Access denied. This resource requires one of these roles: admin, captain. - /api/reservations/restaurant/69a423d55b647a787b71cdc7?page=1&limit=15&status=pending","timestamp":"2026-03-01 17:03:49"}
+{"level":"error","message":"403 - Access denied. This resource requires one of these roles: admin, captain. - /api/reservations/restaurant/69a423d55b647a787b71cdc7?page=1&limit=15&status=confirmed","timestamp":"2026-03-01 17:03:49"}
+{"level":"error","message":"403 - Access denied. This resource requires one of these roles: admin, captain. - /api/reservations/restaurant/69a423d55b647a787b71cdc7?page=1&limit=15&status=seated","timestamp":"2026-03-01 17:03:50"}
+{"level":"error","message":"403 - Access denied. This resource requires one of these roles: admin, captain. - /api/reservations/restaurant/69a423d55b647a787b71cdc7?page=1&limit=15&status=completed","timestamp":"2026-03-01 17:03:51"}
+{"level":"error","message":"403 - Access denied. This resource requires one of these roles: admin, captain. - /api/reservations/restaurant/69a423d55b647a787b71cdc7?page=1&limit=15&status=cancelled","timestamp":"2026-03-01 17:03:52"}
+{"level":"error","message":"403 - Access denied. This resource requires one of these roles: admin, captain. - /api/reservations/restaurant/69a423d55b647a787b71cdc7?page=1&limit=15&status=no_show","timestamp":"2026-03-01 17:03:53"}
+{"level":"error","message":"403 - Access denied. This resource requires one of these roles: admin, captain. - /api/reservations/restaurant/69a423d55b647a787b71cdc7?page=1&limit=15","timestamp":"2026-03-01 17:06:57"}
+{"level":"error","message":"403 - Access denied. This resource requires one of these roles: admin, captain. - /api/reservations/restaurant/69a423d55b647a787b71cdc7?page=1&limit=15","timestamp":"2026-03-01 17:06:57"}
+{"level":"error","message":"403 - Access denied. This resource requires one of these roles: customer. - /api/reservations/my","timestamp":"2026-03-01 17:08:13"}
+{"level":"error","message":"403 - Access denied. This resource requires one of these roles: customer. - /api/reservations/my","timestamp":"2026-03-01 17:08:13"}
+{"level":"error","message":"400 - name is not allowed to be empty. phone is not allowed to be empty. email is not allowed to be empty. address.street is not allowed to be empty. address.area is not allowed to be empty. address.pincode is not allowed to be empty - /api/restaurants","timestamp":"2026-03-01 17:09:14"}
+{"level":"error","message":"403 - Access denied. This resource requires one of these roles: customer. - /api/reservations","timestamp":"2026-03-01 17:09:34"}
+{"level":"info","message":"Email sent: <d7a40e18-89ec-f927-7b21-096005800ba6@tablemint.com>","timestamp":"2026-03-01 17:20:49"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations","timestamp":"2026-03-01 17:20:49"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations/my","timestamp":"2026-03-01 17:21:18"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations/my","timestamp":"2026-03-01 17:21:18"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-03-01 17:24:40"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 17:24:40"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 17:24:40"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 17:24:40"}
+{"level":"error","message":"403 - Access denied. This resource requires one of these roles: admin, owner. - /api/restaurants","timestamp":"2026-03-01 17:29:04"}
+{"level":"error","message":"403 - Access denied. This resource requires one of these roles: admin, owner. - /api/restaurants","timestamp":"2026-03-01 17:29:20"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations/my","timestamp":"2026-03-01 17:29:37"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/reservations/my","timestamp":"2026-03-01 17:29:37"}
+{"level":"error","message":"403 - Access denied. This resource requires one of these roles: admin, owner. - /api/restaurants","timestamp":"2026-03-01 17:29:57"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-03-01 18:07:16"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 18:07:16"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 18:07:16"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 18:07:16"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-03-01 18:07:48"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 18:07:48"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 18:07:48"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 18:07:48"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-03-01 18:08:18"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 18:08:18"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 18:08:18"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 18:08:18"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-03-01 18:09:05"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 18:09:05"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 18:09:05"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 18:09:05"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-03-01 18:09:10"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 18:09:10"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 18:09:10"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 18:09:10"}
+{"level":"info","message":"MongoDB Connected: ac-rbvimgk-shard-00-00.m9dd1md.mongodb.net","timestamp":"2026-03-01 18:10:25"}
+{"level":"info","message":"🚀 TableMint server running on port 5000 in development mode","timestamp":"2026-03-01 18:10:25"}
+{"level":"info","message":"📊 Health check: http://localhost:5000/health","timestamp":"2026-03-01 18:10:25"}
+{"level":"info","message":"🍽️  API base: http://localhost:5000/api","timestamp":"2026-03-01 18:10:25"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/restaurants/my/all","timestamp":"2026-03-01 18:18:29"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/restaurants/my/all","timestamp":"2026-03-01 18:18:29"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/restaurants/my/all","timestamp":"2026-03-01 18:18:45"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/restaurants/my/all","timestamp":"2026-03-01 18:18:45"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/restaurants/my/all","timestamp":"2026-03-01 18:18:48"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/restaurants/my/all","timestamp":"2026-03-01 18:18:48"}
+{"level":"error","message":"400 - email is not allowed to be empty. address.street is not allowed to be empty. address.area is not allowed to be empty. address.pincode is not allowed to be empty - /api/restaurants","timestamp":"2026-03-01 18:19:26"}
+{"level":"error","message":"400 - address.street is not allowed to be empty. address.area is not allowed to be empty. address.pincode is not allowed to be empty - /api/restaurants","timestamp":"2026-03-01 18:19:34"}
+{"level":"error","message":"400 - address.area is not allowed to be empty - /api/restaurants","timestamp":"2026-03-01 18:19:42"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/restaurants/my/all","timestamp":"2026-03-01 18:19:54"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/restaurants/my/all","timestamp":"2026-03-01 18:19:54"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/restaurants/my/all","timestamp":"2026-03-01 18:20:15"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/restaurants/my/all","timestamp":"2026-03-01 18:20:15"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/restaurants/my/all","timestamp":"2026-03-01 18:20:24"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/restaurants/my/all","timestamp":"2026-03-01 18:20:24"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/restaurants/my/all","timestamp":"2026-03-01 18:20:53"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/restaurants/my/all","timestamp":"2026-03-01 18:20:53"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/restaurants/my/all","timestamp":"2026-03-01 18:21:00"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/restaurants/my/all","timestamp":"2026-03-01 18:21:00"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/restaurants/my/all","timestamp":"2026-03-01 18:21:03"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/restaurants/my/all","timestamp":"2026-03-01 18:21:04"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/restaurants/my/all","timestamp":"2026-03-01 18:21:36"}
+{"level":"error","message":"500 - Cannot read properties of undefined (reading 'reduce') - /api/restaurants/my/all","timestamp":"2026-03-01 18:21:36"}

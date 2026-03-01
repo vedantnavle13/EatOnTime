@@ -1,0 +1,12 @@
+node_modules/
+tablemint-backend/node_modules/
+your-react-app/node_modules/
+.env
+tablemint-backend/.env
+your-react-app/.env
+
+build/
+dist/
+your-react-app/build/
+tablemint-backend/dist/
+.DS_Store
